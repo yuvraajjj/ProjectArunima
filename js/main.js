@@ -438,47 +438,37 @@
         }
 
         function viewAboutBoard() {
-            return `
-                ${renderBreadcrumb('About Us', 'who-we-are.html', 'Trust and Advisory Board', 'Ethical governance, transparent stewardship, and multidisciplinary guidance.')}
-                <section class="py-16 bg-white">
-                    <div class="container mx-auto px-4 lg:px-8 max-w-5xl space-y-10">
-                        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-5 flex items-start gap-4">
-                            <i class="fas fa-info-circle text-amber-600 text-xl mt-0.5"></i>
-                            <div class="text-sm text-amber-900">
-                                <strong>Governance Roster Note:</strong> Project Arunima operates as a registered non-profit trust in Uttarakhand led by Founder &amp; Director <strong>Aparna Das</strong>. Official trustee names, designations, and advisory board biographies from the Trust Deed can be populated directly into this governance directory prior to public launch.
-                            </div>
-                        </div>
-
-                        <div class="grid md:grid-cols-2 gap-8">
-                            <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 space-y-4">
-                                <span class="text-xs font-bold uppercase tracking-wider text-brand-pink">Executive Leadership</span>
-                                <h3 class="text-2xl font-bold text-gray-900">Board of Trustees</h3>
-                                <p class="text-gray-600 text-sm leading-relaxed">
-                                    The Board of Trustees oversees fiduciary responsibility, regulatory compliance, child and adult safeguarding policies, and long-term sustainability of Project Arunima's Dehradun campus.
-                                </p>
-                                <div class="bg-white p-4 rounded-xl border border-gray-200 flex items-center gap-4">
-                                    <img src="${ASSETS.aparna}" alt="Aparna Das" class="w-14 h-14 rounded-full object-cover">
-                                    <div>
-                                        <p class="font-bold text-gray-900">Aparna Das</p>
-                                        <p class="text-xs text-brand-pink font-semibold">Founder &amp; Director</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 space-y-4">
-                                <span class="text-xs font-bold uppercase tracking-wider text-brand-dark">Guidance &amp; Expertise</span>
-                                <h3 class="text-2xl font-bold text-gray-900">Advisory Council</h3>
-                                <p class="text-gray-600 text-sm leading-relaxed">
-                                    Official trustee and advisory roster details were not supplied for this prototype. Contact Project Arunima to request the current governance information.
-                                </p>
-                                <a href="contact.html" class="inline-flex items-center gap-2 text-brand-dark font-bold text-sm hover:text-brand-pink pt-2">
-                                    Request Governance &amp; Compliance Dossier <i class="fas fa-arrow-right"></i>
-                                </a>
-                            </div>
-                        </div>
+            const trustees = [
+                { name: 'Vitul Kwatra', role: 'Trustee', image: 'vitul-kwatra.png', bio: 'An investor and curator who has held leadership positions across financial services, telecommunications, and technology.' },
+                { name: 'Umashankar Shankardas', role: 'Trustee', image: 'umashankar-shankardas.png', bio: 'After a career in exports, he moved into work supporting children and families at risk, including HIV-affected communities in Mizoram.' },
+                { name: 'Neeraj Gupta', role: 'Advisor', image: 'neeraj-gupta.png', bio: 'A Chartered Accountant with experience in audit and business advisory for not-for-profit and for-profit organizations.' }
+            ];
+            const advisors = [
+                { name: 'Namrata Sharma', role: 'Parent Representative', image: 'namrata-sharma.png', bio: 'Founder Principal of The Horizon School and a recognized resource person for CBSE teacher training in Dehradun.' },
+                { name: 'Sohail Das', role: 'Board of Advisors', image: 'sohail-das.png', bio: 'An audit manager at a public accounting firm and a licensed Certified Public Accountant.' },
+                { name: 'Kethayun Mehta', role: 'Board of Advisors', image: 'kethayun-mehta.png', bio: 'A social worker with experience supporting diverse populations, including adults with mental health needs and refugee communities.' },
+                { name: 'Neeta Butalia', role: 'Board of Advisors', image: 'neeta-butalia.jpeg', bio: 'A postgraduate in economics and former public servant with more than 35 years of experience.' },
+                { name: 'Leela Raj', role: 'Board of Advisors', image: 'leela-raj.png', bio: 'A project leader at Keystone Institute India with close to two decades of experience working with families and people with disabilities.' },
+                { name: 'Percy Cardozo', role: 'Board of Advisors', image: 'percy-cardozo.png', bio: 'An education, mental health, and disability advocate with experience in psychology, teaching, and child development.' }
+            ];
+            const card = person => `
+                <article class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
+                    <img src="assets/images/board/${person.image}" alt="${person.name}" loading="lazy" class="h-64 w-full bg-gray-100 object-cover object-top">
+                    <div class="p-5">
+                        <p class="text-xs font-bold uppercase tracking-wider text-brand-pink">${person.role}</p>
+                        <h3 class="mt-1 text-xl font-bold text-gray-900">${person.name}</h3>
+                        <p class="mt-3 text-sm leading-relaxed text-gray-600">${person.bio}</p>
                     </div>
-                </section>
-            `;
+                </article>`;
+            return `
+                ${renderBreadcrumb('About Us', 'about.html', 'Trust and Advisory Board', 'Meet the trustees and advisors listed on Project Arunima’s official website.')}
+                <section class="bg-white py-14 md:py-16">
+                    <div class="container mx-auto max-w-6xl space-y-14 px-4 lg:px-8">
+                        <div><h2 class="mb-6 text-2xl font-bold text-gray-900 md:text-3xl">Board of Trustees</h2><div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">${trustees.map(card).join('')}</div></div>
+                        <div><h2 class="mb-6 text-2xl font-bold text-gray-900 md:text-3xl">Board of Advisors</h2><div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">${advisors.map(card).join('')}</div></div>
+                        <p class="border-t border-gray-200 pt-5 text-xs text-gray-500">Portraits and profile information are from <a class="font-semibold text-brand-dark underline" href="https://www.projectarunima.org/board-of-directors/" target="_blank" rel="noopener noreferrer">Project Arunima’s official Board of Directors page</a>. The roster follows the client’s requested updates.</p>
+                    </div>
+                </section>`;
         }
 
         function viewAboutNews() {
