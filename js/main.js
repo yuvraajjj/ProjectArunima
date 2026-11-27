@@ -4,9 +4,15 @@
         const ASSETS = {
             logo: 'https://i.ibb.co/6JJwdwWn/arunima-logo-1.png',
             aparna: 'https://i.ibb.co/h1CbWGwQ/aparna.jpg',
-            familyGroup: 'https://i.ibb.co/WNmw9kjW/555x312-slider3.png',
+            familyGroup: 'assets/images/community/team-outing.webp',
+            homeCommunity: 'assets/images/community/home-community.webp',
+            friendsTogether: 'assets/images/community/friends-together.webp',
+            computerTraining: 'assets/images/community/computer-training.webp',
+            cookingTraining: 'assets/images/community/cooking-training.webp',
+            communityMeal: 'assets/images/community/community-meal.webp',
+            gardening: 'assets/images/community/gardening.webp',
             friendsArt: 'https://i.ibb.co/zhg3PXmC/about-us-friends.jpg',
-            tiffinTeam: 'https://i.ibb.co/KpZMfJ5H/home-page-bnr-min.png'
+            tiffinTeam: 'assets/images/community/arukriti-kitchen.webp'
         };
 
         const ORG_CONTACT = {
@@ -61,7 +67,7 @@
         function viewHome() {
             return `
                 <!-- Hero Section -->
-                <section class="bg-brand-light py-12 md:py-20 relative overflow-hidden">
+                <section class="home-hero bg-brand-light py-12 md:py-20 relative overflow-hidden">
                     <div class="container mx-auto px-4 lg:px-8 flex flex-col-reverse md:flex-row items-center gap-10">
                         <div class="md:w-1/2 space-y-6 z-10 text-center md:text-left">
                             <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight">
@@ -76,7 +82,7 @@
                             </div>
                         </div>
                         <div class="md:w-1/2 rounded-2xl overflow-hidden shadow-2xl z-10 w-full">
-                            <img src="${ASSETS.tiffinTeam}" alt="Friends of Arunima in Tiffin Uniforms" class="w-full h-auto object-cover">
+                            <img src="${ASSETS.homeCommunity}" alt="Project Arunima community gathered beside their vehicle" class="w-full h-auto object-cover">
                         </div>
                     </div>
                 </section>
@@ -104,7 +110,7 @@
                             <!-- Tiffin Service Card -->
                             <div id="tiffin" class="bg-gray-50 rounded-2xl overflow-hidden shadow-xl border border-gray-100 flex flex-col hover:shadow-2xl transition duration-300">
                                 <div class="relative h-64">
-                                    <img src="${ASSETS.tiffinTeam}" alt="Arukriti Tiffin Team" class="w-full h-full object-cover object-top">
+                                    <img src="${ASSETS.cookingTraining}" alt="Friends learning to prepare flatbreads" class="w-full h-full object-cover object-top">
                                     <div class="absolute top-4 right-4 bg-white/90 backdrop-blur text-brand-orange font-bold px-3 py-1 rounded-full text-sm shadow">Freshly Made</div>
                                 </div>
                                 <div class="p-8 flex-grow flex flex-col justify-between space-y-6">
@@ -210,7 +216,7 @@
 
                         <div class="grid lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
                             <div class="rounded-2xl overflow-hidden shadow-xl">
-                                <img src="${ASSETS.familyGroup}" alt="Our Dedicated Staff and Trainees" class="w-full h-full object-cover">
+                                <img src="${ASSETS.familyGroup}" alt="Friends and staff enjoying an outdoor group outing" class="w-full h-full object-cover">
                             </div>
                             <div class="space-y-8">
                                 <!-- Director Profile -->
@@ -267,7 +273,7 @@
                                 </div>
                             </div>
                             <div class="rounded-2xl overflow-hidden shadow-xl border border-gray-100">
-                                <img src="${ASSETS.familyGroup}" alt="Project Arunima Community in Dehradun" class="w-full h-auto object-cover">
+                                <img src="${ASSETS.familyGroup}" alt="Project Arunima friends on an outdoor walkway" class="w-full h-auto object-cover">
                             </div>
                         </div>
 
@@ -577,14 +583,14 @@
                                 </figcaption>
                             </figure>
                             <figure class="bg-gray-50 rounded-2xl overflow-hidden shadow-md border border-gray-100">
-                                <img src="${ASSETS.friendsArt}" alt="Friends painting on the sunlit terrace" class="w-full h-72 object-cover">
+                                <img src="${ASSETS.friendsTogether}" alt="Friends sharing a cheerful moment together" class="w-full h-72 object-cover">
                                 <figcaption class="p-6">
                                     <h3 class="font-bold text-lg text-gray-900">Sunlit Terrace Art Sessions</h3>
                                     <p class="text-sm text-gray-600 mt-1">Focused, joyful, and expressive—our Friends hand-paint vibrant motifs onto textiles that become Arukriti bags and home decor.</p>
                                 </figcaption>
                             </figure>
                             <figure class="bg-gray-50 rounded-2xl overflow-hidden shadow-md border border-gray-100">
-                                <img src="${ASSETS.familyGroup}" alt="Staff and trainees sharing refreshments" class="w-full h-72 object-cover">
+                                <img src="${ASSETS.communityMeal}" alt="Friends sharing a meal together" class="w-full h-72 object-cover">
                                 <figcaption class="p-6">
                                     <h3 class="font-bold text-lg text-gray-900">Togetherness &amp; Shared Moments</h3>
                                     <p class="text-sm text-gray-600 mt-1">Every afternoon tea and celebration strengthens the bond between our Friends and our dedicated local support team.</p>
@@ -637,7 +643,7 @@
                         <!-- Staff Team Card -->
                         <div class="grid md:grid-cols-2 gap-8 items-center bg-gray-50 rounded-3xl p-8 border border-gray-100">
                             <div class="rounded-2xl overflow-hidden shadow-md">
-                                <img src="${ASSETS.familyGroup}" alt="Project Arunima Direct Support Staff" class="w-full h-auto object-cover">
+                                <img src="${ASSETS.familyGroup}" alt="Project Arunima friends and team members on an outdoor outing" class="w-full h-auto object-cover">
                             </div>
                             <div class="space-y-4">
                                 <span class="text-brand-orange font-bold uppercase tracking-wider text-xs">Our Greatest Strength</span>
@@ -782,9 +788,9 @@
                                 </div>
                             </div>
                             <div class="grid grid-cols-2 gap-4">
-                                <img src="${ASSETS.familyGroup}" alt="Residential community gathering" class="rounded-2xl shadow-lg col-span-2 w-full h-64 object-cover">
-                                <img src="${ASSETS.tiffinTeam}" alt="Vocational kitchen training" class="rounded-2xl shadow-md w-full h-44 object-cover object-top">
-                                <img src="${ASSETS.friendsArt}" alt="Creative craft training" class="rounded-2xl shadow-md w-full h-44 object-cover">
+                                <img src="${ASSETS.familyGroup}" alt="Friends and staff enjoying an outdoor group outing" class="rounded-2xl shadow-lg col-span-2 w-full h-64 object-cover">
+                                <img src="${ASSETS.computerTraining}" alt="A Friend learning computer skills with support" class="rounded-2xl shadow-md w-full h-44 object-cover object-top">
+                                <img src="${ASSETS.gardening}" alt="A Friend tending planters in the garden" class="rounded-2xl shadow-md w-full h-44 object-cover">
                             </div>
                         </div>
                     </div>
@@ -875,7 +881,7 @@
                     <div class="container mx-auto px-4 lg:px-8 max-w-6xl space-y-12">
                         <div class="grid lg:grid-cols-2 gap-10 items-center">
                             <div class="rounded-3xl overflow-hidden shadow-xl border border-gray-100">
-                                <img src="${ASSETS.tiffinTeam}" alt="Arukriti Tiffin Service Team" class="w-full h-auto object-cover">
+                                <img src="${ASSETS.tiffinTeam}" alt="Arukriti kitchen team in branded aprons" class="w-full h-auto object-cover">
                             </div>
                             <div class="space-y-5">
                                 <span class="inline-block bg-orange-100 text-brand-orange text-xs font-bold uppercase px-3 py-1 rounded-full">The Tiffin Experience</span>
