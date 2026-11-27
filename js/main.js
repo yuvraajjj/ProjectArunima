@@ -81,25 +81,13 @@
                     </div>
                 </section>
 
-                <!-- Impact Bar -->
-                <section class="bg-brand-dark text-white py-10 relative z-20">
-                    <div class="container mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center divide-x divide-blue-400/30">
-                        <div class="p-2">
-                            <h3 class="text-3xl lg:text-4xl font-bold text-brand-orange">10+</h3>
-                            <p class="text-sm uppercase tracking-wider mt-2 opacity-90 font-medium">Years of Impact</p>
-                        </div>
-                        <div class="p-2">
-                            <h3 class="text-3xl lg:text-4xl font-bold text-brand-orange">45+</h3>
-                            <p class="text-sm uppercase tracking-wider mt-2 opacity-90 font-medium">Friends Supported</p>
-                        </div>
-                        <div class="p-2">
-                            <h3 class="text-3xl lg:text-4xl font-bold text-brand-orange">1,200</h3>
-                            <p class="text-sm uppercase tracking-wider mt-2 opacity-90 font-medium">Tiffins per Month</p>
-                        </div>
-                        <div class="p-2">
-                            <h3 class="text-3xl lg:text-4xl font-bold text-brand-orange">500+</h3>
-                            <p class="text-sm uppercase tracking-wider mt-2 opacity-90 font-medium">Handicrafts Sold</p>
-                        </div>
+                <!-- Impact and support areas -->
+                <section class="home-impact-bar bg-brand-dark text-white py-8 md:py-10 relative z-20" aria-label="Project Arunima support areas">
+                    <div class="container mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 text-center">
+                        <div class="p-3"><h2 class="text-lg md:text-xl font-bold">Assisted Living</h2><p class="text-sm mt-2 opacity-90">A supportive home environment</p></div>
+                        <div class="p-3"><h2 class="text-lg md:text-xl font-bold">Life Skills</h2><p class="text-sm mt-2 opacity-90">Learning for everyday life</p></div>
+                        <div class="p-3"><h2 class="text-lg md:text-xl font-bold">Vocational Learning</h2><p class="text-sm mt-2 opacity-90">Building skills through purposeful work</p></div>
+                        <div class="p-3"><h2 class="text-lg md:text-xl font-bold">Community</h2><p class="text-sm mt-2 opacity-90">Participation, dignity, and belonging</p></div>
                     </div>
                 </section>
 
@@ -681,61 +669,30 @@
         }
 
         function viewAboutFaq() {
-            const faqs = [
-                {
-                    q: 'Who is eligible to join Project Arunima’s residential or training programs?',
-                    a: 'Project Arunima supports neurodiverse adults aged 18 years and above, including individuals with autism and developmental disabilities, who can benefit from structured assisted living, daily life skills, and vocational training.'
-                },
-                {
-                    q: 'Why do you call residents and trainees "Friends"?',
-                    a: 'Language shapes dignity. Calling our residents "Friends" reflects our non-institutional, egalitarian community ethos where adults live, learn, and work together as respected peers.'
-                },
-                {
-                    q: 'Where is Project Arunima located?',
-                    a: 'Our campus is located at Kamboj Plotting, Chalang, Nagal Hatnala, Sahastradhara Road, Dehradun - 248013, Uttarakhand, surrounded by peaceful greenery near the foothills.'
-                },
-                {
-                    q: 'How can families apply for admission or schedule a campus visit?',
-                    a: 'Families can review our 4-step Admissions process on the Admissions page, submit the online Application Form, or reach out directly via phone (+91-8859046829) or email (info@projectarunima.org) to schedule an initial consultation and campus visit.'
-                },
-                {
-                    q: 'What is Arukriti and how does it benefit the Friends?',
-                    a: 'Arukriti by Arunima is our social enterprise encompassing the Arukriti Tiffin Service and Arukriti Handicrafts. Our Friends actively participate in meal preparation, packaging, painting, and crafting—gaining practical vocational skills and pride.'
-                },
-                {
-                    q: 'How can I order from Arukriti Tiffin Service in Dehradun?',
-                    a: 'You can place meal enquiries directly through our Arukriti Tiffin Service page via WhatsApp (+91-8859046829) or search for Arukriti by Arunima on Zomato within Dehradun delivery zones.'
-                },
-                {
-                    q: 'Are donations to Project Arunima eligible for 80G tax exemption?',
-                    a: 'Yes. Project Arunima is a registered charitable trust with Section 12A and 80G certification, enabling Indian donors to claim tax deductions under Section 80G.'
-                },
-                {
-                    q: 'Can college students or professionals volunteer or intern at Project Arunima?',
-                    a: 'Yes! We welcome volunteers, special education interns, and university seminar groups. Please fill out the Volunteer Form under Get Involved so our team can coordinate dates and orientation.'
-                }
+            const faqItems = [
+                ['What is the Assisted Living Model followed by Arunima?', 'अरुणिमा द्वारा अपनाया गया असिस्टेड लिविंग मॉडल क्या है?'],
+                ['What is the typical routine in the day of a resident?', 'निवासी के दिन की सामान्य दिनचर्या क्या होती है?'],
+                ['Do you do therapy at Arunima?', 'क्या अरुणिमा में थेरेपी दी जाती है?'],
+                ['Do you have an in-house doctor?', 'क्या अरुणिमा में डॉक्टर उपलब्ध हैं?'],
+                ['What if the individual has challenging behaviours?', 'यदि व्यक्ति का व्यवहार चुनौतीपूर्ण हो तो क्या किया जाता है?'],
+                ['My son/daughter has very rigid eating habits. How will you manage that?', 'मेरे बेटे/बेटी की खाने की आदतें बहुत सीमित हैं। आप इसे कैसे संभालेंगे?'],
+                ['What happens if there is a medical emergency or any kind of medical requirement?', 'चिकित्सकीय आपातस्थिति या किसी अन्य चिकित्सा आवश्यकता में क्या होता है?'],
+                ['Can parents stay with the residents?', 'क्या माता-पिता निवासियों के साथ रह सकते हैं?'],
+                ['What is the menu like at Arunima?', 'अरुणिमा में भोजन का मेन्यू कैसा होता है?'],
+                ['Do people have a chance to go out?', 'क्या निवासियों को बाहर जाने का अवसर मिलता है?'],
+                ['Do you provide financial aid?', 'क्या आप आर्थिक सहायता प्रदान करते हैं?'],
+                ['What happens to my child if I am no longer around?', 'यदि मैं उपलब्ध न रहूँ तो मेरे बच्चे की देखभाल का क्या होगा?']
             ];
-
             return `
-                ${renderBreadcrumb('About Us', 'who-we-are.html', 'Frequently Asked Questions', 'Helpful answers for families, donors, customers, and volunteers.')}
-                <section class="py-16 bg-white">
-                    <div class="container mx-auto px-4 lg:px-8 max-w-4xl">
-                        <div class="space-y-4" id="faq-accordion-list">
-                            ${faqs.map((item, idx) => `
-                                <div class="border border-gray-200 rounded-2xl overflow-hidden bg-gray-50">
-                                    <button type="button" class="faq-toggle w-full flex justify-between items-center p-6 text-left font-bold text-gray-900 hover:text-brand-pink transition" aria-expanded="${idx === 0 ? 'true' : 'false'}">
-                                        <span class="pr-4">${item.q}</span>
-                                        <i class="fas fa-chevron-down text-brand-pink transition-transform ${idx === 0 ? 'rotate-180' : ''}"></i>
-                                    </button>
-                                    <div class="faq-panel px-6 pb-6 text-gray-600 text-sm leading-relaxed border-t border-gray-200/70 pt-4 ${idx === 0 ? '' : 'hidden'}">
-                                        ${item.a}
-                                    </div>
-                                </div>
-                            `).join('')}
-                        </div>
+                ${renderBreadcrumb('About Us', 'about.html', 'Frequently Asked Questions', 'Questions provided by families. Answers will be added after Project Arunima confirms the current information.')}
+                <section class="py-14 bg-white"><div class="container mx-auto px-4 max-w-4xl">
+                    <div class="flex flex-wrap gap-2 mb-6" role="group" aria-label="FAQ language">
+                        <button type="button" class="faq-language-btn rounded-full bg-brand-pink px-4 py-2 text-white" data-faq-language="en">English</button>
+                        <button type="button" class="faq-language-btn rounded-full border border-gray-300 px-4 py-2" data-faq-language="hi">हिन्दी</button>
                     </div>
-                </section>
-            `;
+                    <p class="mb-6 rounded-xl bg-amber-50 p-4 text-sm text-amber-900">Answers have not been provided in the client FAQ document. Please contact Project Arunima for verified responses.</p>
+                    <div class="space-y-3">${faqItems.map(([en,hi],i)=>`<div class="faq-item rounded-xl border border-gray-200 p-5 font-semibold text-gray-900"><span class="faq-en">${en}</span><span class="faq-hi hidden" lang="hi">${hi}</span></div>`).join('')}</div>
+                </div></section>`;
         }
 
         function viewAboutVideos() {
@@ -1692,6 +1649,23 @@
             `;
         }
 
+        function viewOrgStructure() {
+            const role = (label, cls='') => `<div class="rounded-xl border border-blue-200 bg-white px-4 py-3 text-center font-semibold text-gray-800 shadow-sm ${cls}">${label}</div>`;
+            return `${renderBreadcrumb('About Us','about.html','Organization Structure','Roles and reporting relationships as provided in the organization chart.')}
+                <section class="py-14 bg-white"><div class="container mx-auto px-4 max-w-6xl">
+                    <div class="max-w-xl mx-auto space-y-3">${role('Advisory Board')}<div class="text-center text-blue-500">↓</div>${role('Board of Trustees')}<div class="text-center text-blue-500">↓</div>${role('Executive Director')}</div>
+                    <div class="grid md:grid-cols-2 gap-8 mt-8">
+                        <div class="rounded-2xl bg-blue-50 p-5 md:p-7"><h2 class="text-xl font-bold text-center text-blue-900 mb-4">Operations</h2><div class="space-y-3">${role('Manager of Operations')}${role('Fundraising &amp; Marketing Coordinator')}<div class="ml-6">${role('Fundraising &amp; Marketing Interns')}</div>${role('HR Coordinator')}<div class="ml-6">${role('Guards / Driver')}</div>${role('Accounts Coordinator')}<div class="ml-6">${role('Accountant')}</div>${role('Purchase &amp; Maintenance Coordinator')}<div class="ml-6">${role('Purchase &amp; Maintenance Assistant')}</div>${role('Program Coordinator')}<div class="ml-6 grid gap-3 sm:grid-cols-2">${role('DSPS')}${role('Arukriti Supervisors')}</div></div></div>
+                        <div class="rounded-2xl bg-pink-50 p-5 md:p-7"><h2 class="text-xl font-bold text-center text-pink-900 mb-4">Administration &amp; Residential Support</h2><div class="space-y-3">${role('Manager of Administration')}${role('Residence Coordinator')}<div class="ml-6 grid gap-3 sm:grid-cols-3">${role('DSPS')}${role('Landscaping Staff')}${role('Kitchen / Janitorial Staff')}</div>${role('Health &amp; Wellness Coordinator')}<div class="ml-6">${role('Apartment Supervisors')}</div><div class="ml-12">${role('DSPS')}</div></div></div>
+                    </div><p class="mt-6 text-sm text-gray-500">Role names follow the supplied organization chart. The diagram does not list individual staff members.</p>
+                </div></section>`;
+        }
+
+        function viewEvents() {
+            return `${renderBreadcrumb('Get Involved','get-involved.html','Events & Workshops','Updates and event dates will be posted here when confirmed by Project Arunima.')}
+                <section class="py-16 bg-white"><div class="container mx-auto px-4 max-w-4xl"><div class="rounded-3xl border border-gray-200 bg-gray-50 p-8 md:p-12 text-center"><div class="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full bg-pink-100 text-brand-pink text-2xl"><i class="fas fa-calendar-alt"></i></div><h2 class="text-2xl font-bold text-gray-900">No upcoming events listed</h2><p class="mt-3 text-gray-600">Please contact Project Arunima for current information about events, workshops, and university seminars.</p><a href="contact.html" class="inline-flex mt-6 items-center justify-center rounded-full bg-brand-pink px-6 py-3 text-white font-bold">Contact us</a></div></div></section>`;
+        }
+
         function viewLegalPolicies() {
             return `
                 ${renderBreadcrumb('Legal', 'index.html', 'Website notices', 'Prototype notice for legal, privacy, and product-policy pages.')}
@@ -1717,7 +1691,7 @@
                 </div></section>`;
         }
         const LANDING = {
-            'about': ['About Us', 'Learn about Project Arunima, its community, values, people, and approach to inclusive support.', [['Who We Are','who-we-are.html','An assisted living and training program for adults with autism and other developmental disabilities.'],['Our commitment to inclusivity','inclusivity.html','The people and beliefs that shape Arunima’s inclusive community.'],['Vision and mission','vision-mission.html','Our aims for dignity, growth, and the highest possible independence.'],['Meet the family','meet-the-family.html','Meet the people who make up the Arunima community.'],['Meet the team','meet-the-team.html','The staff and coordinators supporting daily programs.'],['Frequently asked questions','faq.html','Answers for families and people exploring the program.']]],
+            'about': ['About Us', 'Learn about Project Arunima, its community, values, people, and approach to inclusive support.', [['Vision and mission','vision-mission.html','Our aims for dignity, growth, and the highest possible independence.'],['Meet the family','meet-the-family.html','Meet the people who make up the Arunima community.'],['Organization structure','org-structure.html','See how operational, residential, health, and administrative roles are organized.'],['Frequently asked questions','faq.html','Answers for families and people exploring the program.']]],
             'services': ['Services', 'Explore residential support, individualized training, life skills, and learning opportunities for professionals.', [['Residence & training','residence-training.html','Learn about assisted living and individualized daily programs.'],['University & college seminars','university-seminars.html','Training seminars informed by hands-on experience.']]],
             'arukriti': ['Arukriti', 'Arukriti brings together work, skills, creativity, and community through food and handcrafted products.', [['Tiffin service','tiffin-service.html','Explore the community tiffin initiative.'],['Handicrafts','handicrafts.html','Discover handcrafted work made by Friends and local artisans.']]],
             'resources': ['Resources for Families', 'Find practical information and materials for families exploring or participating in Arunima programs.', [['Annual reports','annual-reports.html','Review available organizational reporting information.'],['Policy manual','policy-manual.html','Read about policies and procedures for the project.'],['Application form','application-form.html','Prepare an application enquiry.'],['Packing list','packing-list.html','Use the interactive checklist to prepare belongings.'],['Safety','safety.html','Learn about safety and safeguarding principles.']]],
@@ -1727,15 +1701,17 @@
 
         const ROUTES = {
             'home': { render: viewHome, group: 'home', title: 'Project Arunima | Building Futures, Empowering Lives' },
-            'about-who-we-are': { render: viewAboutWhoWeAre, group: 'about', title: 'Who We Are | Project Arunima' },
-            'about-inclusivity': { render: viewAboutInclusivity, group: 'about', title: 'Our Commitment to Inclusivity | Project Arunima' },
+            'about-who-we-are': { render: () => viewLanding(...LANDING.about), group: 'about', title: 'About Us | Project Arunima' },
+            'about-inclusivity': { render: () => viewLanding(...LANDING.about), group: 'about', title: 'About Us | Project Arunima' },
             'about-brochure': { render: viewAboutBrochure, group: 'about', title: 'Project Brochure | Project Arunima' },
             'about-vision-mission': { render: viewAboutVisionMission, group: 'about', title: 'Vision and Mission | Project Arunima' },
             'about-board': { render: viewAboutBoard, group: 'about', title: 'Trust and Advisory Board | Project Arunima' },
+            'about-org-structure': { render: viewOrgStructure, group: 'about', title: 'Organization Structure | Project Arunima' },
+            'events': { render: viewEvents, group: 'involved', title: 'Events & Workshops | Project Arunima' },
             'about-news': { render: viewAboutNews, group: 'about', title: 'News & Newsletters | Project Arunima' },
             'about-certification': { render: viewAboutCertification, group: 'about', title: 'Legal & Tax Certification | Project Arunima' },
             'about-family': { render: viewAboutFamily, group: 'about', title: 'Meet the Family | Project Arunima' },
-            'about-team': { render: viewAboutTeam, group: 'about', title: 'Meet the Team | Project Arunima' },
+            'about-team': { render: () => viewLanding(...LANDING.about), group: 'about', title: 'About Us | Project Arunima' },
             'about-faq': { render: viewAboutFaq, group: 'about', title: 'FAQ | Project Arunima' },
             'about-videos': { render: viewAboutVideos, group: 'about', title: 'Videos | Project Arunima' },
             'services-residence': { render: viewServicesResidence, group: 'services', title: 'Our Residence & Training Office | Project Arunima' },
@@ -1796,6 +1772,14 @@
                 if (mobileBtn) mobileBtn.setAttribute('aria-expanded', 'false');
             }
 
+            if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+                    if (entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target); }
+                }), { threshold: 0.12 });
+                root.querySelectorAll('section').forEach((section, index) => {
+                    if (index > 0) { section.classList.add('scroll-reveal'); revealObserver.observe(section); }
+                });
+            }
             bindPageInteractions(routeKey);
             document.getElementById('back-to-top')?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
             const galleryItems = ['about-family', 'arukriti-handicrafts', 'services-residence'].includes(routeKey) ? [...root.querySelectorAll('img')] : [];
@@ -1820,6 +1804,12 @@
         function bindPageInteractions(routeKey) {
             // FAQ Accordions
             if (routeKey === 'about-faq') {
+                document.querySelectorAll('.faq-language-btn').forEach(btn => btn.addEventListener('click', () => {
+                    const language = btn.getAttribute('data-faq-language');
+                    document.querySelectorAll('.faq-en').forEach(el => el.classList.toggle('hidden', language !== 'en'));
+                    document.querySelectorAll('.faq-hi').forEach(el => el.classList.toggle('hidden', language !== 'hi'));
+                    document.querySelectorAll('.faq-language-btn').forEach(b => { b.classList.toggle('bg-brand-pink', b === btn); b.classList.toggle('text-white', b === btn); b.classList.toggle('border', b !== btn); });
+                }));
                 document.querySelectorAll('.faq-toggle').forEach(btn => {
                     btn.addEventListener('click', () => {
                         const panel = btn.nextElementSibling;

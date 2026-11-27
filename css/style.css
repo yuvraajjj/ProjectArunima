@@ -1,3 +1,8 @@
 
 :root{--pink:#D81B60;--navy:#1e3a8a;--orange:#f97316}html{scroll-behavior:smooth}body{font-family:Inter,ui-sans-serif,system-ui,sans-serif}.dropdown-scroll::-webkit-scrollbar{width:5px}.dropdown-scroll::-webkit-scrollbar-thumb{background:#cbd5e1;border-radius:9999px}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #f97316;outline-offset:2px}@media(max-width:1279px){#mobile-menu{max-height:82vh;overflow-y:auto}}@media print{header,footer,#whatsapp-float,.no-print{display:none!important}body{background:white!important}}
 .group.dropdown-open > div{opacity:1!important;visibility:visible!important}.gallery-image{cursor:zoom-in}.gallery-image:focus-visible{outline:3px solid #f97316;outline-offset:3px}
+
+/* Brand-color fallbacks keep key controls readable if the Tailwind CDN is blocked or delayed. */
+.bg-brand-pink{background-color:#D81B60}.hover\:bg-brand-pink:hover{background-color:#D81B60}.text-brand-pink{color:#D81B60}.border-brand-pink{border-color:#D81B60}.bg-brand-dark{background-color:#1e3a8a}.text-brand-dark{color:#1e3a8a}.border-brand-dark{border-color:#1e3a8a}.bg-brand-light{background-color:#fdf2f8}.text-brand-orange{color:#f97316}.home-impact-bar{background-color:#1e3a8a!important;color:#fff!important}
+
+.scroll-reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}.scroll-reveal.is-visible{opacity:1;transform:translateY(0)}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scroll-reveal{opacity:1;transform:none;transition:none}}

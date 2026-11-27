@@ -2,15 +2,13 @@
 
 - Home — `index.html`
 - About Us — `about.html`
-  - Who We Are — `who-we-are.html`
-  - Inclusivity — `inclusivity.html`
   - Project Brochure — `brochure.html`
   - Vision and Mission — `vision-mission.html`
   - Trust and Advisory Board — `board.html`
+  - Organization Structure — `org-structure.html`
   - News and Newsletters — `news.html`
   - Legal and Tax Certification — `certifications.html`
   - Meet the Family — `meet-the-family.html`
-  - Meet the Team — `meet-the-team.html`
   - FAQ — `faq.html`
   - Videos — `videos.html`
 - Services — `services.html`
@@ -27,6 +25,7 @@
   - Safety — `safety.html`
 - Get Involved — `get-involved.html`
   - Admissions — `admissions.html`
+  - Events and Workshops — `events.html`
   - Donate — `donate.html`
   - Jobs — `jobs.html`
   - Partners — `partners.html`
