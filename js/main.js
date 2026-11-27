@@ -6,6 +6,7 @@
             aparna: 'https://i.ibb.co/h1CbWGwQ/aparna.jpg',
             familyGroup: 'assets/images/community/team-outing.webp',
             homeCommunity: 'assets/images/community/home-community.webp',
+            homePath: 'assets/images/community/home-path.webp',
             friendsTogether: 'assets/images/community/friends-together.webp',
             computerTraining: 'assets/images/community/computer-training.webp',
             cookingTraining: 'assets/images/community/cooking-training.webp',
@@ -67,53 +68,59 @@
         function viewHome() {
             return `
                 <!-- Hero Section -->
-                <section class="home-hero bg-brand-light py-12 md:py-20 relative overflow-hidden">
-                    <div class="container mx-auto px-4 lg:px-8 flex flex-col-reverse md:flex-row items-center gap-10">
-                        <div class="md:w-1/2 space-y-6 z-10 text-center md:text-left">
-                            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight">
-                                Building Futures, <br><span class="text-brand-pink">Empowering Lives</span>
-                            </h1>
-                            <p class="text-lg text-gray-600 leading-relaxed max-w-xl mx-auto md:mx-0">
-                                For more than a decade, Project Arunima has provided comprehensive residential and support programs to empower neurodiverse individuals. We build skills, foster purpose, and support every step toward an independent life.
-                            </p>
-                            <div class="flex flex-wrap justify-center md:justify-start gap-4 pt-4">
+                <section class="home-hero home-hero-story relative overflow-hidden">
+                    <img src="${ASSETS.homeCommunity}" alt="Friends and team members together outside Project Arunima" class="home-hero-photo" fetchpriority="high">
+                    <div class="home-hero-scrim" aria-hidden="true"></div>
+                    <div class="home-sunburst" aria-hidden="true"></div>
+                    <div class="home-hero-inner container mx-auto px-4 lg:px-8">
+                        <div class="home-hero-copy">
+                            <p class="home-kicker">Building Futures, Empowering Lives</p>
+                            <h1>What does it mean to be a <span>Friend?</span></h1>
+                            <p class="home-story-intro">Maybe it’s a home. Maybe it’s a community. Maybe it’s simply a place where life gets to unfold.</p>
+                            <div class="home-hero-actions flex flex-wrap gap-4 pt-4">
                                 <a href="donate.html" class="bg-brand-pink text-white px-8 py-3.5 rounded-full font-bold shadow-lg hover:shadow-xl hover:-translate-y-1 transition transform text-lg">Donate Now</a>
-                                <a href="tiffin-service.html" class="bg-white border-2 border-brand-dark text-brand-dark px-8 py-3.5 rounded-full font-bold hover:bg-brand-dark hover:text-white transition shadow-md text-lg">Order Tiffin</a>
+                                <a href="tiffin-service.html" class="home-secondary-action bg-white border-2 border-brand-dark text-brand-dark px-8 py-3.5 rounded-full font-bold hover:bg-brand-dark hover:text-white transition shadow-md text-lg">Order Tiffin</a>
                             </div>
-                        </div>
-                        <div class="md:w-1/2 rounded-2xl overflow-hidden shadow-2xl z-10 w-full">
-                            <img src="${ASSETS.homeCommunity}" alt="Project Arunima community gathered beside their vehicle" class="w-full h-auto object-cover">
                         </div>
                     </div>
                 </section>
 
                 <!-- Impact and support areas -->
-                <section class="home-impact-bar bg-brand-dark text-white py-8 md:py-10 relative z-20" aria-label="Project Arunima support areas">
-                    <div class="container mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 text-center">
-                        <div class="p-3"><h2 class="text-lg md:text-xl font-bold">Assisted Living</h2><p class="text-sm mt-2 opacity-90">A supportive home environment</p></div>
-                        <div class="p-3"><h2 class="text-lg md:text-xl font-bold">Life Skills</h2><p class="text-sm mt-2 opacity-90">Learning for everyday life</p></div>
-                        <div class="p-3"><h2 class="text-lg md:text-xl font-bold">Vocational Learning</h2><p class="text-sm mt-2 opacity-90">Building skills through purposeful work</p></div>
-                        <div class="p-3"><h2 class="text-lg md:text-xl font-bold">Community</h2><p class="text-sm mt-2 opacity-90">Participation, dignity, and belonging</p></div>
+                <section class="home-impact-bar home-path-transition relative z-20" aria-label="Project Arunima support areas">
+                    <img src="${ASSETS.homePath}" alt="" aria-hidden="true" loading="lazy" class="home-transition-photo">
+                    <div class="home-transition-shade" aria-hidden="true"></div>
+                    <div class="home-journey container mx-auto px-4 lg:px-8">
+                        <div class="home-journey-intro home-reveal">
+                            <span class="home-question-note">What is Project Arunima?</span>
+                            <p class="home-story-support">A simple idea: that growing older should come with choice, dignity, comfort and belonging. A place where our Friends can build routines, learn new things, make choices, share moments and simply live life.</p>
+                            <p class="home-original-intro">For more than a decade, Project Arunima has provided comprehensive residential and support programs to empower neurodiverse individuals. We build skills, foster purpose, and support every step toward an independent life.</p>
+                        </div>
+                        <div class="home-theme-grid grid grid-cols-2 md:grid-cols-4 gap-0">
+                            <article class="home-theme-chapter home-reveal"><span class="home-chapter-number">01</span><h2>Assisted Living</h2><p>A supportive home environment</p></article>
+                            <article class="home-theme-chapter home-reveal"><span class="home-chapter-number">02</span><h2>Life Skills</h2><p>Learning for everyday life</p></article>
+                            <article class="home-theme-chapter home-reveal"><span class="home-chapter-number">03</span><h2>Vocational Learning</h2><p>Building skills through purposeful work</p></article>
+                            <article class="home-theme-chapter home-reveal"><span class="home-chapter-number">04</span><h2>Community</h2><p>Participation, dignity, and belonging</p></article>
+                        </div>
                     </div>
                 </section>
 
                 <!-- Arukriti Section -->
-                <section id="arukriti" class="py-16 md:py-24 bg-white">
+                <section id="arukriti" class="home-arukriti py-16 md:py-24 bg-white">
                     <div class="container mx-auto px-4 lg:px-8">
-                        <div class="text-center mb-16">
+                        <div class="home-arukriti-heading home-reveal mb-12">
                             <span class="text-brand-pink font-bold tracking-wider uppercase text-sm mb-2 block">Our Initiatives</span>
                             <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Arukriti <span class="font-normal text-gray-500">by Arunima</span></h2>
                             <p class="text-gray-600 max-w-2xl mx-auto text-lg">Our in-house vocational initiatives where our Friends and local artisans create value, earn income, and build confidence.</p>
                         </div>
 
-                        <div class="grid md:grid-cols-2 gap-10 max-w-6xl mx-auto">
+                        <div class="home-arukriti-grid grid md:grid-cols-2 gap-10 max-w-6xl mx-auto">
                             <!-- Tiffin Service Card -->
-                            <div id="tiffin" class="bg-gray-50 rounded-2xl overflow-hidden shadow-xl border border-gray-100 flex flex-col hover:shadow-2xl transition duration-300">
-                                <div class="relative h-64">
+                            <div id="tiffin" class="home-enterprise home-enterprise-tiffin home-reveal bg-gray-50 rounded-2xl overflow-hidden shadow-xl border border-gray-100 flex flex-col hover:shadow-2xl transition duration-300">
+                                <div class="home-enterprise-media relative h-64">
                                     <img src="${ASSETS.cookingTraining}" alt="Friends learning to prepare flatbreads" class="w-full h-full object-cover object-top">
                                     <div class="absolute top-4 right-4 bg-white/90 backdrop-blur text-brand-orange font-bold px-3 py-1 rounded-full text-sm shadow">Freshly Made</div>
                                 </div>
-                                <div class="p-8 flex-grow flex flex-col justify-between space-y-6">
+                                <div class="home-enterprise-copy p-8 flex-grow flex flex-col justify-between space-y-6">
                                     <div>
                                         <h3 class="text-2xl font-bold mb-3 flex items-center gap-2"><i class="fas fa-box-open text-brand-orange"></i> The Tiffin Experience</h3>
                                         <p class="text-gray-600 leading-relaxed">Fresh, hygienic, and wholesome meals prepared daily by our neurodiverse team. Taste the dedication in every bite while supporting our community.</p>
@@ -130,12 +137,12 @@
                             </div>
 
                             <!-- Handicrafts Card -->
-                            <div id="handicrafts" class="bg-gray-50 rounded-2xl overflow-hidden shadow-xl border border-gray-100 flex flex-col hover:shadow-2xl transition duration-300">
-                                <div class="relative h-64">
+                            <div id="handicrafts" class="home-enterprise home-enterprise-crafts home-reveal bg-gray-50 rounded-2xl overflow-hidden shadow-xl border border-gray-100 flex flex-col hover:shadow-2xl transition duration-300">
+                                <div class="home-enterprise-media relative h-64">
                                     <img src="${ASSETS.friendsArt}" alt="Friends painting handicrafts" class="w-full h-full object-cover">
                                     <div class="absolute top-4 right-4 bg-white/90 backdrop-blur text-brand-dark font-bold px-3 py-1 rounded-full text-sm shadow">Handmade</div>
                                 </div>
-                                <div class="p-8 flex-grow flex flex-col justify-between space-y-6">
+                                <div class="home-enterprise-copy p-8 flex-grow flex flex-col justify-between space-y-6">
                                     <div>
                                         <h3 class="text-2xl font-bold mb-3 flex items-center gap-2"><i class="fas fa-paint-brush text-brand-dark"></i> Handcrafted with Joy</h3>
                                         <p class="text-gray-600 leading-relaxed">Unique home decor, bags, and art pieces crafted meticulously by our Friends and local community artisans. Each piece tells a story of empowerment.</p>
@@ -152,10 +159,10 @@
                 </section>
 
                 <!-- Fundraiser / Support Us Section -->
-                <section id="donate" class="py-16 bg-brand-light">
+                <section id="donate" class="home-donate-section py-16 bg-brand-light">
                     <div class="container mx-auto px-4 lg:px-8 max-w-5xl">
-                        <div class="bg-white rounded-3xl shadow-xl p-8 md:p-12 border-t-8 border-brand-pink">
-                            <div class="text-center mb-8">
+                        <div class="home-donate-panel bg-white rounded-3xl shadow-xl p-8 md:p-12 border-t-8 border-brand-pink">
+                        <div class="home-donate-heading home-reveal text-center mb-8">
                                 <h2 class="text-3xl md:text-4xl font-bold mb-4">Support Our Journey</h2>
                                 <p class="text-gray-600 max-w-2xl mx-auto">Your generous contributions directly fund skill training, residential care, and vocational independence for our Friends.</p>
                             </div>
@@ -175,18 +182,18 @@
 
                             <!-- Impact Tiers -->
                             <div class="grid sm:grid-cols-3 gap-6 mb-10">
-                                <a href="donate.html" class="block border border-gray-200 hover:border-brand-pink transition rounded-xl p-6 bg-white text-center shadow-sm">
+                                <a href="donate.html" class="home-donation-tier block border border-gray-200 hover:border-brand-pink transition rounded-xl p-6 bg-white text-center shadow-sm">
                                     <div class="w-12 h-12 bg-pink-50 text-brand-pink rounded-full flex items-center justify-center text-xl mx-auto mb-3"><i class="fas fa-palette"></i></div>
                                     <h4 class="font-bold text-2xl text-gray-900">₹ 500</h4>
                                     <p class="text-sm text-gray-500 mt-2">Funds 1 week of art and craft supplies.</p>
                                 </a>
-                                <a href="donate.html" class="block border-2 border-brand-dark rounded-xl p-6 bg-white text-center shadow-md relative transform sm:-translate-y-2 hover:shadow-lg transition">
+                                <a href="donate.html" class="home-donation-tier home-donation-featured block border-2 border-brand-dark rounded-xl p-6 bg-white text-center shadow-md relative transform sm:-translate-y-2 hover:shadow-lg transition">
                                     <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-brand-dark text-white text-xs font-bold px-3 py-1 rounded-full">Most Popular</div>
                                     <div class="w-12 h-12 bg-blue-50 text-brand-dark rounded-full flex items-center justify-center text-xl mx-auto mb-3 mt-1"><i class="fas fa-book-reader"></i></div>
                                     <h4 class="font-bold text-2xl text-gray-900">₹ 2,000</h4>
                                     <p class="text-sm text-gray-500 mt-2">Provides 1 month of vocational training.</p>
                                 </a>
-                                <a href="donate.html" class="block border border-gray-200 hover:border-brand-pink transition rounded-xl p-6 bg-white text-center shadow-sm">
+                                <a href="donate.html" class="home-donation-tier block border border-gray-200 hover:border-brand-pink transition rounded-xl p-6 bg-white text-center shadow-sm">
                                     <div class="w-12 h-12 bg-green-50 text-green-600 rounded-full flex items-center justify-center text-xl mx-auto mb-3"><i class="fas fa-home"></i></div>
                                     <h4 class="font-bold text-2xl text-gray-900">₹ 5,000</h4>
                                     <p class="text-sm text-gray-500 mt-2">Sponsors comprehensive monthly care.</p>
@@ -206,17 +213,20 @@
                 </section>
 
                 <!-- Our Family / Stories -->
-                <section class="py-16 md:py-24 bg-white">
+                <section id="arunima-family" class="home-family-section py-16 md:py-24 bg-white">
                     <div class="container mx-auto px-4 lg:px-8">
-                        <div class="text-center mb-16">
+                        <div class="home-family-heading home-reveal text-center mb-16">
                             <span class="text-brand-orange font-bold tracking-wider uppercase text-sm mb-2 block">Community</span>
                             <h2 class="text-3xl md:text-4xl font-bold mb-4">The Arunima Family</h2>
                             <p class="text-gray-600 max-w-2xl mx-auto text-lg">Every smile at Arunima starts with a caring trainer. We are a community built on love, patience, and professional support.</p>
                         </div>
 
-                        <div class="grid lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
-                            <div class="rounded-2xl overflow-hidden shadow-xl">
-                                <img src="${ASSETS.familyGroup}" alt="Friends and staff enjoying an outdoor group outing" class="w-full h-full object-cover">
+                        <div class="home-family-layout grid lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
+                            <div class="home-family-collage home-reveal" aria-label="Moments from everyday life at Project Arunima">
+                                <img src="${ASSETS.familyGroup}" alt="Friends and staff enjoying an outdoor group outing" class="home-family-photo home-family-photo-main" loading="lazy">
+                                <img src="${ASSETS.friendsTogether}" alt="Friends sharing a cheerful moment together" class="home-family-photo home-family-photo-small" loading="lazy">
+                                <img src="${ASSETS.communityMeal}" alt="Friends sharing a meal together" class="home-family-photo home-family-photo-detail" loading="lazy">
+                                <span class="home-collage-sunburst" aria-hidden="true"></span>
                             </div>
                             <div class="space-y-8">
                                 <!-- Director Profile -->
@@ -1774,6 +1784,11 @@
                 }), { threshold: 0.12 });
                 root.querySelectorAll('section').forEach((section, index) => {
                     if (index > 0) { section.classList.add('scroll-reveal'); revealObserver.observe(section); }
+                });
+                root.querySelectorAll('.home-reveal').forEach((element, index) => {
+                    element.classList.add('scroll-reveal');
+                    element.style.setProperty('--home-reveal-delay', `${Math.min(index % 5, 3) * 75}ms`);
+                    revealObserver.observe(element);
                 });
             }
             bindPageInteractions(routeKey);
